@@ -10,10 +10,10 @@ Be sure to implement all the requirements listed at [PDT-INF-02-001 - Lab Module
 INSTRUCTIONS: Describe, in your own words, the high-level functionality of this lab module by answering the questions listed below.
 
 What does your implementation do? 
-
+this implementation validates the edge device app repo through robust testing of simulator, emulator, and manager modules, as well as introduces some minor bug fixes.
 
 How does your implementation work?
-
+Largely, this labmodule was just verification of provided code through testing, however, some patches were introduces, such as adding the enableEmulator flag to the [EdgeDevice] section of the config file, and changing the name of the function call LedDisplayEmulatorTask() to LedActuatorDisplayEmulatorTask() in the test_LedDisplayEmulatorTask file in order to match the function call present in the actual emulator task.
 
 ### Design Diagram(s)
 
